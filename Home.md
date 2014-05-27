@@ -1,1 +1,1 @@
-Welcome to the phonebook wiki!
+# Учебный проект Телефонный справочник
