@@ -23,7 +23,7 @@
 
 После проверки работы сервлета утилитой cUrl необходимо попробовать реализовать web-интерфейс, используя JavaScript MVC фреймворк [AngularJS](https://angularjs.org/), аналогично тому, как это сделано для `rest.RESTService` на странице `index.jsp`. По сути все сведется к созданию новой страницы, скажем `index2.jsp`, полностью повторяющей содержимое `index.jsp`, однако в участок 
 
-> &lt;!-- AngularJS App Code ==================================================== --&gt;
+> &lt;!-- AngularJS App Code =================== --&gt;
 >
 > &lt;script src=&quot;js/app.js&quot;&gt;&lt;/script&gt;
 >
