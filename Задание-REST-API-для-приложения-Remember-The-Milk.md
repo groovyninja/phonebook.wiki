@@ -19,3 +19,13 @@
 * Запрос на изменение значения атрибута note на "new note value" записи с id=1. Два варианта
     1. `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X PUT -d '{"id":"1", "note":"new note value"}' http://localhost:8080/rtm/rest/record/`
     2. `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X PUT -d '{"id":"1", "note":"new note value"}' http://localhost:8080/rtm/rest/record/1`
+* Запрос на удаление записи с идентификатором id=1 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X DELETE http://localhost:8080/rtm/rest/record/1`
+
+После проверки работы сервлета утилитой cUrl необходимо попробовать реализовать web-интерфейс, используя JavaScript MVC фреймворк [AngularJS](https://angularjs.org/), аналогично тому, как это сделано для `rest.RESTService` на странице `index.jsp`. По сути все сведется к созданию новой страницы, скажем `index2.jsp`, полностью повторяющей содержимое `index.jsp`, однако в участок 
+
+`<!-- AngularJS App Code ==================================================== -->
+<script src="js/app.js"></script>
+<script src="js/services.js"></script>
+<script src="js/controllers.js"></script>`
+
+необходимо прописать новые js файлы, либо оставить прежние, но в файле `js/services.js` прописать корректные url адреса, ссылаясь на новый REST API `/rst/`. В последнем случае, прежний функционал, будет утрачен.
