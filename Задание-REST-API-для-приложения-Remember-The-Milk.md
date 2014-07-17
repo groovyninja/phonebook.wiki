@@ -17,5 +17,5 @@
 * Запрос на выборку одной записи `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://localhost/rst/1`. Заметим, что `/rst/1` есть путь к REST сервлету и id выбираемой записи.
 * Запрос на добавление записи new Record(1, "my first record") `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X POST -d '{"id":"1", "note":"my first record"}' http://localhost:8080/rtm/rest/record/`
 * Запрос на изменение значения атрибута note на "new note value" записи с id=1. Два варианта
-1. `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X PUT -d '{"id":"1", "note":"new note value"}' http://localhost:8080/rtm/rest/record/`
-2. `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X PUT -d '{"id":"1", "note":"new note value"}' http://localhost:8080/rtm/rest/record/1`
+    1. `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X PUT -d '{"id":"1", "note":"new note value"}' http://localhost:8080/rtm/rest/record/`
+    2. `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X PUT -d '{"id":"1", "note":"new note value"}' http://localhost:8080/rtm/rest/record/1`
